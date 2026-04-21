@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<textarea oninput="count()" id="txt"></textarea>
+<p id="c"></p>
+
+<script>
+function count(){
+    c.innerText = txt.value.length + " ta belgi";
+}
+</script>
+
+</body>
+</html>
+<!-- 2-mashq -->
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="password" id="p">
+<button onclick="toggle()">Show</button>
+
+<script>
+function toggle(){
+    p.type = p.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
